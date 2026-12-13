@@ -3,9 +3,30 @@
 
 int main()
 {
-    Crypt crypt; // create the obj
-    crypt.DisplayMessage(); // display the message
+    Crypt crypt;
+    int choice = 0;
 
-    std::cin.get(); // pause for a keypress before closing
+    // Display the main menu..
+    std::cout << "===== Crypt Menu =====\n";
+    std::cout << "1. Enter the Crypt\n";
+    std::cout << "2. Flee\n";
+    std::cout << "======================\n";
+    std::cout << "Enter your choice: ";
+    std::cin >> choice;
+
+    // Process the player's selection..
+    if (choice == 1)
+    {
+        crypt.DisplayMessage();
+    }
+    else if (choice == 2)
+    {
+        std::cout << "You flee from the crypt!\n";
+    }
+    else
+    {
+        std::cout << "Invalid selection!\n";
+    }
+
     return 0;
 }
